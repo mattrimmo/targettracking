@@ -3,10 +3,10 @@
   "AUDCB2500657": {
    "isrc": "AUDCB2500657",
    "release_date": "2026-11-13",
-   "updated": "2026-12-04T06:21:26+00:00",
+   "updated": "2026-12-05T14:42:45+00:00",
    "momentum": "steady",
    "ups": 4,
-   "downs": 3,
+   "downs": 4,
    "signal_count": 4,
    "tags": [
     "editorial",
@@ -20,20 +20,20 @@
      "kind": "flow",
      "floor": 2000,
      "low_volume": false,
-     "week": 53813,
-     "prev": 72720,
-     "pct": -26,
-     "total": 211358,
-     "as_of": "2026-12-03",
+     "week": 53601,
+     "prev": 67818,
+     "pct": -21,
+     "total": 220328,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      84825,
-      72720,
-      53813
+      98909,
+      67818,
+      53601
      ]
     },
     {
@@ -43,20 +43,20 @@
      "kind": "level",
      "floor": 10000,
      "low_volume": false,
-     "week": 4010633,
-     "prev": 3832907,
-     "pct": 5,
-     "total": 4010633,
-     "as_of": "2026-12-04",
+     "week": 4115948,
+     "prev": 3831887,
+     "pct": 7,
+     "total": 4115948,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
       null,
       null,
-      2701641,
-      2453727,
-      3832907,
-      4010633
+      2782390,
+      2447696,
+      3831887,
+      4115948
      ]
     },
     {
@@ -66,20 +66,20 @@
      "kind": "flow",
      "floor": 300,
      "low_volume": false,
-     "week": 2041,
-     "prev": 1438,
-     "pct": 42,
-     "total": 5194,
-     "as_of": "2026-12-04",
+     "week": 1841,
+     "prev": 1624,
+     "pct": 13,
+     "total": 5452,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
-      33,
-      1682,
-      1438,
-      2041
+      565,
+      1422,
+      1624,
+      1841
      ]
     },
     {
@@ -112,20 +112,20 @@
      "kind": "flow",
      "floor": 20,
      "low_volume": true,
-     "week": 6,
-     "prev": 9,
-     "pct": -33,
-     "total": 142,
-     "as_of": "2026-12-04",
+     "week": 10,
+     "prev": 7,
+     "pct": 43,
+     "total": 144,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
-      111,
-      16,
-      9,
-      6
+      114,
+      13,
+      7,
+      10
      ]
     },
     {
@@ -135,20 +135,20 @@
      "kind": "flow",
      "floor": 20000,
      "low_volume": false,
-     "week": 1110793,
-     "prev": 1199427,
-     "pct": -7,
-     "total": 4487029,
-     "as_of": "2026-12-02",
+     "week": 798640,
+     "prev": 1228800,
+     "pct": -35,
+     "total": 4533588,
+     "as_of": "2026-12-04",
      "spark": [
       null,
       null,
       null,
-      299883,
-      742420,
-      1134395,
-      1199427,
-      1110793
+      322952,
+      962188,
+      1142701,
+      1228800,
+      798640
      ]
     },
     {
@@ -181,20 +181,20 @@
      "kind": "flow",
      "floor": 20000,
      "low_volume": false,
-     "week": 116173,
-     "prev": 755397,
-     "pct": -85,
-     "total": 3126240,
-     "as_of": "2026-12-03",
+     "week": 2452,
+     "prev": 765496,
+     "pct": -100,
+     "total": 3126323,
+     "as_of": "2026-12-04",
      "spark": [
       null,
       null,
       null,
-      707834,
-      712927,
-      732906,
-      755397,
-      116173
+      708333,
+      713825,
+      734212,
+      765496,
+      2452
      ]
     },
     {
@@ -227,20 +227,20 @@
      "kind": "flow",
      "floor": 10000,
      "low_volume": true,
-     "week": 1713,
-     "prev": 3308,
-     "pct": -48,
-     "total": 17382,
-     "as_of": "2026-12-03",
+     "week": 1685,
+     "prev": 2865,
+     "pct": -41,
+     "total": 17653,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      12361,
-      3308,
-      1713
+      13103,
+      2865,
+      1685
      ]
     },
     {
@@ -250,46 +250,37 @@
      "kind": "flow",
      "floor": 1000,
      "low_volume": false,
-     "week": 1241,
-     "prev": 1885,
-     "pct": -34,
-     "total": 5187,
-     "as_of": "2026-12-03",
+     "week": 1249,
+     "prev": 1141,
+     "pct": 9,
+     "total": 5507,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      2061,
-      1885,
-      1241
+      3117,
+      1141,
+      1249
      ]
     }
    ],
    "signals": [
     {
      "group": "Streaming",
-     "text": "New Amazon Music editorial: Nectar, Fresh Dance",
-     "strength": 272,
+     "text": "New Deezer editorial: Brit Bangers",
+     "strength": 281,
      "positive": true,
      "kind": "editorial"
     },
     {
      "group": "Discovery",
-     "text": "New Shazam charts: Belfast United Kingdom #144, Birmingham United Kingdom #152",
+     "text": "New Shazam charts: Belfast United Kingdom #123, Birmingham United Kingdom #188",
      "strength": 202,
      "positive": true,
      "kind": "chart"
-    },
-    {
-     "group": "Discovery",
-     "text": "Shazams +42% (2,041 this week vs 1,438 last week)",
-     "strength": 42,
-     "positive": true,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "shazams"
     },
     {
      "group": "Social",
@@ -301,18 +292,45 @@
      "metric": "ig_reels"
     },
     {
+     "group": "Discovery",
+     "text": "Shazams +13% (1,841 this week vs 1,624 last week)",
+     "strength": 13,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "shazams"
+    },
+    {
+     "group": "DJ & club",
+     "text": "SoundCloud plays +9% (1,249 this week vs 1,141 last week)",
+     "strength": 9,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "sc_plays"
+    },
+    {
      "group": "Streaming",
-     "text": "Spotify playlist reach +5% (4,010,633 now vs 3,832,907 a week ago)",
-     "strength": 5,
+     "text": "Spotify playlist reach +7% (4,115,948 now vs 3,831,887 a week ago)",
+     "strength": 7,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
      "metric": "spotify_reach"
     },
     {
+     "group": "Streaming",
+     "text": "Spotify streams -21% (53,601 this week vs 67,818 last week)",
+     "strength": -21,
+     "positive": false,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "spotify_streams"
+    },
+    {
      "group": "Social",
-     "text": "TikTok views -7% (1,110,793 this week vs 1,199,427 last week)",
-     "strength": -7,
+     "text": "TikTok views -35% (798,640 this week vs 1,228,800 last week)",
+     "strength": -35,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -320,26 +338,15 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify streams -26% (53,813 this week vs 72,720 last week)",
-     "strength": -26,
+     "text": "Apple Music editorial down 1 on last week (9 → 8)",
+     "strength": -100,
      "positive": false,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "spotify_streams"
-    },
-    {
-     "group": "DJ & club",
-     "text": "SoundCloud plays -34% (1,241 this week vs 1,885 last week)",
-     "strength": -34,
-     "positive": false,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "sc_plays"
+     "kind": "drop"
     },
     {
      "group": "Social",
-     "text": "Instagram views -85% (116,173 this week vs 755,397 last week)",
-     "strength": -85,
+     "text": "Instagram views -100% (2,452 this week vs 765,496 last week)",
+     "strength": -100,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -356,17 +363,17 @@
     },
     {
      "group": "Social",
-     "text": "TikTok videos -33% (6 this week vs 9 last week)",
-     "strength": -33,
-     "positive": false,
+     "text": "TikTok videos +43% (10 this week vs 7 last week)",
+     "strength": 43,
+     "positive": true,
      "kind": "growth",
      "low_volume": true,
      "metric": "tiktok_videos"
     },
     {
      "group": "Social",
-     "text": "YouTube views -48% (1,713 this week vs 3,308 last week)",
-     "strength": -48,
+     "text": "YouTube views -41% (1,685 this week vs 2,865 last week)",
+     "strength": -41,
      "positive": false,
      "kind": "growth",
      "low_volume": true,
@@ -375,8 +382,8 @@
    ],
    "counts": {
     "spotify_editorial": 5,
-    "apple_editorial": 9,
-    "deezer_editorial": 3,
+    "apple_editorial": 8,
+    "deezer_editorial": 4,
     "amazon_editorial": 6,
     "beatport_charts": 0,
     "shazam_charts": 3
@@ -406,7 +413,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       28,
@@ -430,7 +438,8 @@
       268,
       208,
       262,
-      208
+      208,
+      258
      ]
     },
     "spotify_streams": {
@@ -456,7 +465,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       644,
@@ -479,7 +489,8 @@
       7241,
       4570,
       4570,
-      9591
+      9591,
+      8970
      ]
     },
     "spotify_reach": {
@@ -507,32 +518,34 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
-      661368,
-      2701641,
-      2781909,
-      2832481,
-      2855027,
-      3038002,
-      3048921,
-      3297048,
-      2453727,
-      2447447,
-      3746826,
-      3765090,
-      3734379,
-      3734084,
-      3735867,
-      3832907,
-      3831731,
-      3862514,
-      3869439,
-      3872784,
-      3873408,
-      3873408,
-      4010633
+      661497,
+      2702082,
+      2782390,
+      2832974,
+      2855532,
+      3038493,
+      3049422,
+      3297491,
+      2453988,
+      2447696,
+      3747010,
+      3765278,
+      3734534,
+      3734240,
+      3736024,
+      3833062,
+      3831887,
+      3862676,
+      3869666,
+      3873017,
+      3873656,
+      3873656,
+      4114546,
+      4115948
      ]
     },
     "tiktok_videos": {
@@ -558,7 +571,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       3,
@@ -581,7 +595,8 @@
       1,
       3,
       0,
-      0
+      0,
+      2
      ]
     }
    },
@@ -589,7 +604,7 @@
     "spotify": [
      {
       "name": "Workout Beats",
-      "followers": 1299084,
+      "followers": 1299020,
       "position": 9,
       "peak": 9,
       "added_at": "2026-11-22",
@@ -601,7 +616,7 @@
      },
      {
       "name": "Dance Generation",
-      "followers": 448349,
+      "followers": 448322,
       "position": 8,
       "peak": 5,
       "added_at": "2026-11-19",
@@ -613,7 +628,7 @@
      },
      {
       "name": "Nouveautés Electro",
-      "followers": 197244,
+      "followers": 197309,
       "position": 52,
       "peak": 15,
       "added_at": "2026-11-12",
@@ -637,7 +652,7 @@
      },
      {
       "name": "The Dance List",
-      "followers": 114674,
+      "followers": 114723,
       "position": 31,
       "peak": 16,
       "added_at": "2026-11-13",
@@ -664,7 +679,7 @@
      {
       "name": "New in Dance",
       "followers": null,
-      "position": 14,
+      "position": 27,
       "peak": 2,
       "added_at": "2026-11-13",
       "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
@@ -686,18 +701,6 @@
       "new": false
      },
      {
-      "name": "Future Dance Hits",
-      "followers": null,
-      "position": 6,
-      "peak": 3,
-      "added_at": "2026-11-13",
-      "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
-      "curator": "Apple Music Dance",
-      "type": "Editorial",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fa/97/bc/fa97bc23-b9d5-2e69-cc8d-82415eec7ffc/U0MtTVMtV1ctRnV0dXJlX0RhbmNlX0hpdHMtQURBTV9JRD0xMDczNzc2Mjg2LnBuZw.png/120x120SC.DN02.webp",
-      "new": false
-     },
-     {
       "name": "danceXL",
       "followers": null,
       "position": 21,
@@ -706,13 +709,13 @@
       "url": "https://music.apple.com/us/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740",
       "curator": "Apple Music Dance",
       "type": "Editorial",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2a/35/83/2a35831a-efd2-2cf2-5c2c-5dfa4400ac13/1e47e9bc-092e-477c-a9ee-baa24d98dd1e.png/120x120SC.DN02.webp",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6b/22/ff/6b22ff6b-74fe-2f2e-1150-13b5d2a99ced/f8003c33-7e4c-4550-8f60-a4e5e51b9f5b.png/120x120SC.DN02.webp",
       "new": false
      },
      {
       "name": "Dance Workout",
       "followers": null,
-      "position": 7,
+      "position": 77,
       "peak": 5,
       "added_at": "2026-11-13",
       "url": "https://music.apple.com/us/playlist/dance-workout/pl.bb5b34f808f04cf6bdc57d9f1a98c918",
@@ -724,7 +727,7 @@
      {
       "name": "New in Pop",
       "followers": null,
-      "position": 60,
+      "position": 68,
       "peak": 6,
       "added_at": "2026-11-13",
       "url": "https://music.apple.com/us/playlist/new-in-pop/pl.16ef2c958d6e4b20ac75d783cb787053",
@@ -748,7 +751,7 @@
      {
       "name": "Joel Corry Essentials",
       "followers": null,
-      "position": 12,
+      "position": 13,
       "peak": 9,
       "added_at": "2026-11-13",
       "url": "https://music.apple.com/us/playlist/joel-corry-essentials/pl.7b3de6e3d54947deaa419f96dc2ddc9b",
@@ -760,8 +763,20 @@
     ],
     "deezer": [
      {
+      "name": "Brit Bangers",
+      "followers": 41204,
+      "position": 29,
+      "peak": 29,
+      "added_at": "2026-12-04",
+      "url": "https://www.deezer.com/playlist/4503899902",
+      "curator": "Laeti - Deezer Dance & EDM Editor",
+      "type": null,
+      "image": "https://cdn-images.dzcdn.net/images/playlist/627279ab44f5c14e1b08e303da9fbd00/1000x1000-000000-80-0-0.jpg",
+      "new": true
+     },
+     {
       "name": "Bass House",
-      "followers": 23819,
+      "followers": 23817,
       "position": 45,
       "peak": 45,
       "added_at": "2026-11-20",
@@ -773,9 +788,9 @@
      },
      {
       "name": "Club Rush",
-      "followers": 10422,
-      "position": 29,
-      "peak": 29,
+      "followers": 10425,
+      "position": 4,
+      "peak": 4,
       "added_at": "2026-11-16",
       "url": "https://www.deezer.com/playlist/11753127741",
       "curator": "Laeti - Deezer Dance & EDM Editor",
@@ -797,34 +812,6 @@
      }
     ],
     "amazon": [
-     {
-      "name": "Nectar",
-      "followers": null,
-      "position": 34,
-      "peak": 15,
-      "added_at": "2026-11-12",
-      "url": "https://music.amazon.com.au/playlists/B0BL966ZW6",
-      "curator": "Amazon Music",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/41VJH9bWIKL.jpg",
-      "new": true,
-      "markets": [
-       "AR",
-       "AU",
-       "BE",
-       "BR",
-       "CA",
-       "DE",
-       "ES",
-       "FR",
-       "GB",
-       "IN",
-       "IT",
-       "JP",
-       "MX",
-       "US"
-      ]
-     },
      {
       "name": "Dance UK",
       "followers": null,
@@ -855,41 +842,25 @@
      {
       "name": "Fresh Dance",
       "followers": null,
-      "position": 48,
-      "peak": 12,
+      "position": 52,
+      "peak": 8,
       "added_at": "2026-11-13",
-      "url": "https://music.amazon.de/playlists/B0BZDGPB7S",
+      "url": "https://music.amazon.co.uk/playlists/B07PHH6RVJ",
       "curator": "Amazon Music",
       "type": null,
-      "image": "https://m.media-amazon.com/images/I/51Vi23TP-BL.jpg",
-      "new": true,
+      "image": "https://m.media-amazon.com/images/I/41k1ze+5A-L.jpg",
+      "new": false,
       "markets": [
        "AR",
        "AU",
        "BE",
        "BR",
-       "CA",
        "DE",
        "GB",
        "IN",
        "JP",
        "MX",
        "US"
-      ]
-     },
-     {
-      "name": "Novità Dance",
-      "followers": null,
-      "position": 49,
-      "peak": 5,
-      "added_at": "2026-11-13",
-      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
-      "curator": "Esperti di Amazon Music.",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/51hPltdYCqL.jpg",
-      "new": false,
-      "markets": [
-       "IT"
       ]
      },
      {
@@ -921,6 +892,49 @@
       "markets": [
        "ES"
       ]
+     },
+     {
+      "name": "Nectar",
+      "followers": null,
+      "position": 56,
+      "peak": 15,
+      "added_at": "2026-11-12",
+      "url": "https://music.amazon.com.au/playlists/B0BL966ZW6",
+      "curator": "Amazon Music",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41aeywDOPwL.jpg",
+      "new": false,
+      "markets": [
+       "AR",
+       "AU",
+       "BE",
+       "BR",
+       "CA",
+       "DE",
+       "ES",
+       "FR",
+       "GB",
+       "IN",
+       "IT",
+       "JP",
+       "MX",
+       "US"
+      ]
+     },
+     {
+      "name": "Novità Dance",
+      "followers": null,
+      "position": 59,
+      "peak": 5,
+      "added_at": "2026-11-13",
+      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
+      "curator": "Esperti di Amazon Music.",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41Tfu1J+kvL.jpg",
+      "new": false,
+      "markets": [
+       "IT"
+      ]
      }
     ],
     "beatport": [],
@@ -929,8 +943,8 @@
      {
       "name": "United Kingdom - Dance",
       "followers": null,
-      "position": 36,
-      "peak": 36,
+      "position": 30,
+      "peak": 30,
       "added_at": "2026-11-15",
       "url": "https://music.apple.com/us/playlist/shazam-charts-united-kingdom-dance/pl.25b4bc330ebd4019b179b1e661bf518e",
       "curator": null,
@@ -941,7 +955,7 @@
      {
       "name": "Belfast United Kingdom",
       "followers": null,
-      "position": 144,
+      "position": 123,
       "peak": 120,
       "added_at": "2026-11-30",
       "url": "https://music.apple.com/us/playlist/shazam-charts-belfast-united-kingdom/pl.c521e63f726f4e868935565c5034fdae",
@@ -953,7 +967,7 @@
      {
       "name": "Birmingham United Kingdom",
       "followers": null,
-      "position": 152,
+      "position": 188,
       "peak": 147,
       "added_at": "2026-12-01",
       "url": "https://music.apple.com/us/playlist/shazam-charts-birmingham-united-kingdom/pl.2c989e536d1d4e6b9f3c010c8e05d556",
@@ -1027,6 +1041,15 @@
      "amazon_editorial": 6,
      "beatport_charts": 0,
      "shazam_charts": 3
+    },
+    {
+     "date": "2026-12-05",
+     "spotify_editorial": 5,
+     "apple_editorial": 8,
+     "deezer_editorial": 4,
+     "amazon_editorial": 6,
+     "beatport_charts": 0,
+     "shazam_charts": 3
     }
    ],
    "songstats": {
@@ -1037,11 +1060,11 @@
   "CBEFB2608427": {
    "isrc": "CBEFB2608427",
    "release_date": "2026-11-20",
-   "updated": "2026-12-04T06:21:29+00:00",
+   "updated": "2026-12-05T14:42:48+00:00",
    "momentum": "accelerating",
-   "ups": 9,
-   "downs": 5,
-   "signal_count": 9,
+   "ups": 11,
+   "downs": 4,
+   "signal_count": 11,
    "tags": [
     "dj",
     "editorial",
@@ -1055,20 +1078,20 @@
      "kind": "flow",
      "floor": 2000,
      "low_volume": false,
-     "week": 790223,
-     "prev": 629856,
-     "pct": 25,
-     "total": 1420079,
-     "as_of": "2026-12-03",
+     "week": 823534,
+     "prev": 738887,
+     "pct": 11,
+     "total": 1566212,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      0,
-      629856,
-      790223
+      3791,
+      738887,
+      823534
      ]
     },
     {
@@ -1078,20 +1101,20 @@
      "kind": "level",
      "floor": 10000,
      "low_volume": false,
-     "week": 31449286,
-     "prev": 19853026,
-     "pct": 58,
-     "total": 31449286,
-     "as_of": "2026-12-04",
+     "week": 30968291,
+     "prev": 19931880,
+     "pct": 55,
+     "total": 30968291,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
       null,
       null,
       null,
-      13193412,
-      19853026,
-      31449286
+      13393604,
+      19931880,
+      30968291
      ]
     },
     {
@@ -1101,20 +1124,20 @@
      "kind": "flow",
      "floor": 300,
      "low_volume": false,
-     "week": 4783,
-     "prev": 6911,
-     "pct": -31,
-     "total": 11782,
-     "as_of": "2026-12-04",
+     "week": 4762,
+     "prev": 6574,
+     "pct": -28,
+     "total": 12763,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      88,
-      6911,
-      4783
+      1427,
+      6574,
+      4762
      ]
     },
     {
@@ -1124,20 +1147,20 @@
      "kind": "flow",
      "floor": 30,
      "low_volume": false,
-     "week": 353,
-     "prev": 207,
-     "pct": 71,
-     "total": 571,
-     "as_of": "2026-12-04",
+     "week": 398,
+     "prev": 238,
+     "pct": 67,
+     "total": 666,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      11,
-      207,
-      353
+      30,
+      238,
+      398
      ]
     },
     {
@@ -1170,20 +1193,20 @@
      "kind": "flow",
      "floor": 20000,
      "low_volume": false,
-     "week": 4504326,
-     "prev": 3145591,
-     "pct": 43,
-     "total": 8411175,
-     "as_of": "2026-12-03",
+     "week": 4368416,
+     "prev": 3104429,
+     "pct": 41,
+     "total": 8572967,
+     "as_of": "2026-12-04",
      "spark": [
       null,
       null,
       null,
-      4803,
-      106925,
-      648949,
-      3145591,
-      4504326
+      6836,
+      150224,
+      942336,
+      3104429,
+      4368416
      ]
     },
     {
@@ -1239,11 +1262,11 @@
      "kind": "flow",
      "floor": 10,
      "low_volume": true,
-     "week": 3,
+     "week": 2,
      "prev": 2,
-     "pct": 50,
-     "total": 5,
-     "as_of": "2026-12-04",
+     "pct": 0,
+     "total": 4,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
@@ -1252,7 +1275,7 @@
       0,
       0,
       2,
-      3
+      2
      ]
     },
     {
@@ -1262,20 +1285,20 @@
      "kind": "flow",
      "floor": 10000,
      "low_volume": false,
-     "week": 81842,
-     "prev": 98849,
-     "pct": -17,
-     "total": 180691,
-     "as_of": "2026-12-03",
+     "week": 59042,
+     "prev": 115466,
+     "pct": -49,
+     "total": 192190,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      0,
-      98849,
-      81842
+      17682,
+      115466,
+      59042
      ]
     },
     {
@@ -1285,10 +1308,10 @@
      "kind": "flow",
      "floor": 3,
      "low_volume": false,
-     "week": 18,
+     "week": 26,
      "prev": 21,
-     "pct": -14,
-     "total": 45,
+     "pct": 24,
+     "total": 53,
      "as_of": "2026-12-04",
      "spark": [
       null,
@@ -1298,7 +1321,7 @@
       null,
       5,
       21,
-      18
+      26
      ]
     },
     {
@@ -1308,20 +1331,20 @@
      "kind": "flow",
      "floor": 1000,
      "low_volume": false,
-     "week": 125232,
-     "prev": 143663,
-     "pct": -13,
-     "total": 326491,
-     "as_of": "2026-12-03",
+     "week": 117044,
+     "prev": 149097,
+     "pct": -21,
+     "total": 360461,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      57596,
-      143663,
-      125232
+      94320,
+      149097,
+      117044
      ]
     }
    ],
@@ -1330,6 +1353,13 @@
      "group": "Streaming",
      "text": "New Spotify editorial: Dance Party, Massive Dance Hits, mint Canada",
      "strength": 303,
+     "positive": true,
+     "kind": "editorial"
+    },
+    {
+     "group": "Streaming",
+     "text": "New Deezer editorial: Brit Bangers",
+     "strength": 281,
      "positive": true,
      "kind": "editorial"
     },
@@ -1350,23 +1380,23 @@
      "metric": "tiktok_videos"
     },
     {
-     "group": "Discovery",
-     "text": "New Shazam charts: United Kingdom (Discovery) #6, Cardiff United Kingdom #117, Sheffield United Kingdom #123",
-     "strength": 203,
-     "positive": true,
-     "kind": "chart"
-    },
-    {
      "group": "DJ & club",
-     "text": "11 new Beatport DJ charts: PRG Radio, AMMIL, Caleb Laurenson, Cchristop  Herhsuarez +7 more",
-     "strength": 190,
+     "text": "13 new Beatport DJ charts: PRG Radio, AMMIL, Caleb Laurenson, Cchristop  Herhsuarez +9 more",
+     "strength": 220,
      "positive": true,
      "kind": "dj"
     },
     {
      "group": "Discovery",
-     "text": "Radio plays +71% (353 this week vs 207 last week)",
-     "strength": 71,
+     "text": "New Shazam charts: United Kingdom (Discovery) #6, Cardiff United Kingdom #105",
+     "strength": 202,
+     "positive": true,
+     "kind": "chart"
+    },
+    {
+     "group": "Discovery",
+     "text": "Radio plays +67% (398 this week vs 238 last week)",
+     "strength": 67,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
@@ -1374,8 +1404,8 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify playlist reach +58% (31,449,286 now vs 19,853,026 a week ago)",
-     "strength": 58,
+     "text": "Spotify playlist reach +55% (30,968,291 now vs 19,931,880 a week ago)",
+     "strength": 55,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
@@ -1383,17 +1413,26 @@
     },
     {
      "group": "Social",
-     "text": "TikTok views +43% (4,504,326 this week vs 3,145,591 last week)",
-     "strength": 43,
+     "text": "TikTok views +41% (4,368,416 this week vs 3,104,429 last week)",
+     "strength": 41,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
      "metric": "tiktok_views"
     },
     {
+     "group": "DJ & club",
+     "text": "DJ supports (1001Tracklists) +24% (26 this week vs 21 last week)",
+     "strength": 24,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "dj_supports"
+    },
+    {
      "group": "Streaming",
-     "text": "Spotify streams +25% (790,223 this week vs 629,856 last week)",
-     "strength": 25,
+     "text": "Spotify streams +11% (823,534 this week vs 738,887 last week)",
+     "strength": 11,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
@@ -1401,39 +1440,30 @@
     },
     {
      "group": "DJ & club",
-     "text": "SoundCloud plays -13% (125,232 this week vs 143,663 last week)",
-     "strength": -13,
+     "text": "SoundCloud plays -21% (117,044 this week vs 149,097 last week)",
+     "strength": -21,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
      "metric": "sc_plays"
     },
     {
-     "group": "DJ & club",
-     "text": "DJ supports (1001Tracklists) -14% (18 this week vs 21 last week)",
-     "strength": -14,
-     "positive": false,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "dj_supports"
-    },
-    {
-     "group": "Social",
-     "text": "YouTube views -17% (81,842 this week vs 98,849 last week)",
-     "strength": -17,
-     "positive": false,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "yt_views"
-    },
-    {
      "group": "Discovery",
-     "text": "Shazams -31% (4,783 this week vs 6,911 last week)",
-     "strength": -31,
+     "text": "Shazams -28% (4,762 this week vs 6,574 last week)",
+     "strength": -28,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
      "metric": "shazams"
+    },
+    {
+     "group": "Social",
+     "text": "YouTube views -49% (59,042 this week vs 115,466 last week)",
+     "strength": -49,
+     "positive": false,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "yt_views"
     },
     {
      "group": "Streaming",
@@ -1444,21 +1474,21 @@
     },
     {
      "group": "Social",
-     "text": "YouTube Shorts +50% (3 this week vs 2 last week)",
-     "strength": 50,
-     "positive": true,
+     "text": "YouTube Shorts +0% (2 this week vs 2 last week)",
+     "strength": 0,
+     "positive": false,
      "kind": "growth",
      "low_volume": true,
      "metric": "yt_shorts"
     }
    ],
    "counts": {
-    "spotify_editorial": 14,
+    "spotify_editorial": 13,
     "apple_editorial": 5,
-    "deezer_editorial": 4,
+    "deezer_editorial": 5,
     "amazon_editorial": 11,
     "beatport_charts": 2,
-    "shazam_charts": 21
+    "shazam_charts": 19
    },
    "daily": {
     "shazams": {
@@ -1477,7 +1507,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       1339,
@@ -1493,7 +1524,8 @@
       671,
       511,
       538,
-      656
+      656,
+      981
      ]
     },
     "spotify_streams": {
@@ -1512,7 +1544,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       3791,
@@ -1528,7 +1561,8 @@
       114006,
       69149,
       69149,
-      150256
+      150256,
+      146133
      ]
     },
     "spotify_reach": {
@@ -1549,25 +1583,27 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
-      1213194,
-      13193412,
-      13389107,
-      13421084,
-      13462522,
-      14450031,
-      14495339,
-      14886575,
-      19853026,
-      19928530,
-      20047578,
-      20155921,
-      20242832,
-      20223810,
-      20273547,
-      31449286
+      1213117,
+      13197488,
+      13393604,
+      13425589,
+      13467063,
+      14455079,
+      14500453,
+      14891950,
+      19855378,
+      19931880,
+      20050925,
+      20159280,
+      20248228,
+      20228302,
+      20278058,
+      31490102,
+      30968291
      ]
     },
     "tiktok_videos": {
@@ -1661,9 +1697,9 @@
       2,
       2,
       1,
-      3,
-      2,
-      1
+      4,
+      4,
+      6
      ]
     }
    },
@@ -1671,9 +1707,9 @@
     "spotify": [
      {
       "name": "Dance Party",
-      "followers": 9236338,
-      "position": 82,
-      "peak": 82,
+      "followers": 9236218,
+      "position": 76,
+      "peak": 76,
       "added_at": "2026-12-04",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DXaXB8fQg7xif",
       "curator": "Spotify",
@@ -1683,7 +1719,7 @@
      },
      {
       "name": "mint",
-      "followers": 5404716,
+      "followers": 5403694,
       "position": 9,
       "peak": 9,
       "added_at": "2026-11-27",
@@ -1695,9 +1731,9 @@
      },
      {
       "name": "Cardio",
-      "followers": 4075784,
-      "position": 77,
-      "peak": 77,
+      "followers": 4075572,
+      "position": 73,
+      "peak": 73,
       "added_at": "2026-11-27",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DWSJHnPb1f0X3",
       "curator": "Spotify",
@@ -1707,7 +1743,7 @@
      },
      {
       "name": "Housewerk",
-      "followers": 2040793,
+      "followers": 2041571,
       "position": 2,
       "peak": 1,
       "added_at": "2026-11-20",
@@ -1719,7 +1755,7 @@
      },
      {
       "name": "Dance Rising",
-      "followers": 1801685,
+      "followers": 1801481,
       "position": 11,
       "peak": 6,
       "added_at": "2026-11-20",
@@ -1731,7 +1767,7 @@
      },
      {
       "name": "Massive Dance Hits",
-      "followers": 1400029,
+      "followers": 1399844,
       "position": 6,
       "peak": 6,
       "added_at": "2026-12-04",
@@ -1743,7 +1779,7 @@
      },
      {
       "name": "Club Hits 2026",
-      "followers": 1143889,
+      "followers": 1143812,
       "position": 2,
       "peak": 2,
       "added_at": "2026-11-19",
@@ -1755,7 +1791,7 @@
      },
      {
       "name": "Singled Out",
-      "followers": 921200,
+      "followers": 921702,
       "position": 39,
       "peak": 39,
       "added_at": "2026-11-24",
@@ -1767,7 +1803,7 @@
      },
      {
       "name": "UK House Music",
-      "followers": 741175,
+      "followers": 741160,
       "position": 1,
       "peak": 1,
       "added_at": "2026-11-20",
@@ -1778,21 +1814,9 @@
       "new": false
      },
      {
-      "name": "New Music Friday",
-      "followers": 531106,
-      "position": 81,
-      "peak": 81,
-      "added_at": "2026-11-20",
-      "url": "https://open.spotify.com/playlist/37i9dQZF1DWXJfnUiYjUKT",
-      "curator": "Spotify",
-      "type": "Editorial",
-      "image": "https://i.scdn.co/image/ab67706f000000025ecd496aafeeff2437e21d9a",
-      "new": false
-     },
-     {
       "name": "New Dance Pop",
-      "followers": 466267,
-      "position": 17,
+      "followers": 466811,
+      "position": 18,
       "peak": 6,
       "added_at": "2026-11-27",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DWWOGXILUAh53",
@@ -1803,7 +1827,7 @@
      },
      {
       "name": "mint Canada",
-      "followers": 297113,
+      "followers": 297077,
       "position": 21,
       "peak": 21,
       "added_at": "2026-12-04",
@@ -1815,7 +1839,7 @@
      },
      {
       "name": "Deep & Minimal",
-      "followers": 95138,
+      "followers": 95174,
       "position": 1,
       "peak": 1,
       "added_at": "2026-11-20",
@@ -1854,7 +1878,7 @@
      {
       "name": "Breaking Dance",
       "followers": null,
-      "position": 8,
+      "position": 46,
       "peak": 8,
       "added_at": "2026-11-20",
       "url": "https://music.apple.com/us/playlist/breaking-dance/pl.77a913605bba4a968c5cb2b93d87b2ca",
@@ -1866,7 +1890,7 @@
      {
       "name": "New in Dance",
       "followers": null,
-      "position": 20,
+      "position": 131,
       "peak": 19,
       "added_at": "2026-11-20",
       "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
@@ -1878,7 +1902,7 @@
      {
       "name": "Future Dance Hits",
       "followers": null,
-      "position": 42,
+      "position": 53,
       "peak": 27,
       "added_at": "2026-11-20",
       "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
@@ -1903,15 +1927,27 @@
     "deezer": [
      {
       "name": "Fresh House",
-      "followers": 45954,
-      "position": 1,
+      "followers": 45962,
+      "position": 6,
       "peak": 1,
       "added_at": "2026-11-20",
       "url": "https://www.deezer.com/playlist/6090195324",
       "curator": "Laeti - Deezer Dance & EDM Editor",
       "type": null,
-      "image": "https://cdn-images.dzcdn.net/images/playlist/2686efc6b1c49a5d5d485f1369839b0d/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/playlist/f28fb14a7dcbf77b1fd56df35987af14/1000x1000-000000-80-0-0.jpg",
       "new": false
+     },
+     {
+      "name": "Brit Bangers",
+      "followers": 41204,
+      "position": 28,
+      "peak": 28,
+      "added_at": "2026-12-04",
+      "url": "https://www.deezer.com/playlist/4503899902",
+      "curator": "Laeti - Deezer Dance & EDM Editor",
+      "type": null,
+      "image": "https://cdn-images.dzcdn.net/images/playlist/627279ab44f5c14e1b08e303da9fbd00/1000x1000-000000-80-0-0.jpg",
+      "new": true
      },
      {
       "name": "Summer House",
@@ -1927,7 +1963,7 @@
      },
      {
       "name": "Feel Good House",
-      "followers": 16445,
+      "followers": 16448,
       "position": 13,
       "peak": 13,
       "added_at": "2026-11-20",
@@ -1939,14 +1975,14 @@
      },
      {
       "name": "Beats Of Tomorrow",
-      "followers": 2957,
-      "position": 5,
+      "followers": 2962,
+      "position": 3,
       "peak": 1,
       "added_at": "2026-11-20",
       "url": "https://www.deezer.com/playlist/13103861683",
       "curator": "Laeti - Deezer Dance & EDM Editor",
       "type": null,
-      "image": "https://cdn-images.dzcdn.net/images/playlist/d2e033d9af6c225b40e27c2d23a5eeaa/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/playlist/e9737d234cfa95b3f9a08bae8d32222a/1000x1000-000000-80-0-0.jpg",
       "new": false
      }
     ],
@@ -1980,32 +2016,6 @@
       ]
      },
      {
-      "name": "Heaters",
-      "followers": null,
-      "position": 1,
-      "peak": 1,
-      "added_at": "2026-11-20",
-      "url": "https://music.amazon.co.uk/playlists/B079M5ZY77",
-      "curator": "Amazon Music",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/41UhS+aJx3L.jpg",
-      "new": false,
-      "markets": [
-       "AR",
-       "AU",
-       "BE",
-       "BR",
-       "CA",
-       "DE",
-       "FR",
-       "GB",
-       "IN",
-       "IT",
-       "MX",
-       "US"
-      ]
-     },
-     {
       "name": "Dance UK",
       "followers": null,
       "position": 2,
@@ -2033,6 +2043,60 @@
       ]
      },
      {
+      "name": "Deep Tech",
+      "followers": null,
+      "position": 3,
+      "peak": 3,
+      "added_at": "2026-11-19",
+      "url": "https://music.amazon.com.br/playlists/B0DSG4TDHC",
+      "curator": "Amazon Music",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41CTQWoH74L.jpg",
+      "new": false,
+      "markets": [
+       "AR",
+       "AU",
+       "BE",
+       "BR",
+       "CA",
+       "DE",
+       "ES",
+       "FR",
+       "GB",
+       "IN",
+       "IT",
+       "JP",
+       "MX",
+       "US"
+      ]
+     },
+     {
+      "name": "Heaters",
+      "followers": null,
+      "position": 4,
+      "peak": 1,
+      "added_at": "2026-11-20",
+      "url": "https://music.amazon.fr/playlists/B08CQMZ5H6",
+      "curator": "Amazon Music",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41JNXi5H2VL.jpg",
+      "new": false,
+      "markets": [
+       "AR",
+       "AU",
+       "BE",
+       "BR",
+       "CA",
+       "DE",
+       "FR",
+       "GB",
+       "IN",
+       "IT",
+       "MX",
+       "US"
+      ]
+     },
+     {
       "name": "Club Rules",
       "followers": null,
       "position": 4,
@@ -2051,37 +2115,14 @@
      {
       "name": "Nectar",
       "followers": null,
-      "position": 7,
+      "position": 8,
       "peak": 7,
       "added_at": "2026-12-04",
-      "url": "https://music.amazon.es/playlists/B07G4M3GC4",
+      "url": "https://music.amazon.co.jp/playlists/B07G4MLV27",
       "curator": "Amazon Music",
       "type": null,
       "image": "https://m.media-amazon.com/images/I/41aeywDOPwL.jpg",
       "new": true,
-      "markets": [
-       "AR",
-       "CA",
-       "DE",
-       "ES",
-       "FR",
-       "GB",
-       "IT",
-       "MX",
-       "US"
-      ]
-     },
-     {
-      "name": "Deep Tech",
-      "followers": null,
-      "position": 8,
-      "peak": 8,
-      "added_at": "2026-11-19",
-      "url": "https://music.amazon.com.br/playlists/B0DSG4TDHC",
-      "curator": "Amazon Music",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/41cvAbS9+XL.jpg",
-      "new": false,
       "markets": [
        "AR",
        "AU",
@@ -2102,10 +2143,10 @@
      {
       "name": "Fresh Dance",
       "followers": null,
-      "position": 28,
-      "peak": 28,
+      "position": 29,
+      "peak": 27,
       "added_at": "2026-11-19",
-      "url": "https://music.amazon.co.jp/playlists/B086BV3LFQ",
+      "url": "https://music.amazon.com.au/playlists/B086BZ59PH",
       "curator": "Amazon Music",
       "type": null,
       "image": "https://m.media-amazon.com/images/I/41k1ze+5A-L.jpg",
@@ -2155,6 +2196,21 @@
       ]
      },
      {
+      "name": "Novità Dance",
+      "followers": null,
+      "position": 44,
+      "peak": 44,
+      "added_at": "2026-11-20",
+      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
+      "curator": "Esperti di Amazon Music.",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41Tfu1J+kvL.jpg",
+      "new": false,
+      "markets": [
+       "IT"
+      ]
+     },
+     {
       "name": "2026!",
       "followers": null,
       "position": 46,
@@ -2167,21 +2223,6 @@
       "new": true,
       "markets": [
        "GB"
-      ]
-     },
-     {
-      "name": "Novità Dance",
-      "followers": null,
-      "position": 132,
-      "peak": 59,
-      "added_at": "2026-11-20",
-      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
-      "curator": "Esperti di Amazon Music.",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/51hPltdYCqL.jpg",
-      "new": false,
-      "markets": [
-       "IT"
       ]
      }
     ],
@@ -2213,6 +2254,14 @@
     ],
     "beatport_dj": [
      {
+      "name": "\"Like A Star\" Chart",
+      "owner": "Luis Rodriguez",
+      "position": 10,
+      "added_at": "2026-12-04",
+      "url": "https://www.beatport.com/chart/like-a-star-chart/911043",
+      "new": true
+     },
+     {
       "name": "PRG Radio Dance Music Chart 2026 Top 100",
       "owner": "PRG Radio",
       "position": 1,
@@ -2226,6 +2275,14 @@
       "position": 3,
       "added_at": "2026-12-03",
       "url": "https://www.beatport.com/chart/beat-the-street-top-10/910918",
+      "new": true
+     },
+     {
+      "name": "EYES ON ME",
+      "owner": "Mikey Barreneche",
+      "position": 7,
+      "added_at": "2026-12-03",
+      "url": "https://www.beatport.com/chart/eyes-on-me/910973",
       "new": true
      },
      {
@@ -2413,7 +2470,7 @@
      {
       "name": "United Kingdom - Dance",
       "followers": null,
-      "position": 7,
+      "position": 8,
       "peak": 7,
       "added_at": "2026-11-21",
       "url": "https://music.apple.com/us/playlist/shazam-charts-united-kingdom-dance/pl.25b4bc330ebd4019b179b1e661bf518e",
@@ -2435,45 +2492,9 @@
       "new": false
      },
      {
-      "name": "Newcastle upon Tyne United Kingdom",
-      "followers": null,
-      "position": 56,
-      "peak": 51,
-      "added_at": "2026-11-25",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-newcastle-upon-tyne-united-kingdom/pl.c47d9d373bc04600adc8e70be9d75c88",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
-      "name": "Bristol United Kingdom",
-      "followers": null,
-      "position": 57,
-      "peak": 57,
-      "added_at": "2026-11-26",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-bristol-united-kingdom/pl.75f1e044b0844615a9dcd630596b152a",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
-      "name": "Nottingham United Kingdom",
-      "followers": null,
-      "position": 58,
-      "peak": 41,
-      "added_at": "2026-11-23",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-nottingham-united-kingdom/pl.1c525c0e2d7c470e85d7e67dbd998ab7",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
       "name": "Liverpool United Kingdom",
       "followers": null,
-      "position": 70,
+      "position": 53,
       "peak": 41,
       "added_at": "2026-11-23",
       "url": "https://music.apple.com/us/playlist/shazam-charts-liverpool-united-kingdom/pl.1466c6b3ac3942f195f3f8bfd1fbde84",
@@ -2483,33 +2504,9 @@
       "new": false
      },
      {
-      "name": "Birmingham United Kingdom",
-      "followers": null,
-      "position": 72,
-      "peak": 65,
-      "added_at": "2026-11-24",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-birmingham-united-kingdom/pl.2c989e536d1d4e6b9f3c010c8e05d556",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
-      "name": "Manchester United Kingdom",
-      "followers": null,
-      "position": 74,
-      "peak": 74,
-      "added_at": "2026-11-22",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-manchester-united-kingdom/pl.c738ec2c872b4b7ea66406117691d67c",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
       "name": "Belfast United Kingdom",
       "followers": null,
-      "position": 79,
+      "position": 59,
       "peak": 34,
       "added_at": "2026-11-22",
       "url": "https://music.apple.com/us/playlist/shazam-charts-belfast-united-kingdom/pl.c521e63f726f4e868935565c5034fdae",
@@ -2519,9 +2516,93 @@
       "new": false
      },
      {
+      "name": "Newcastle upon Tyne United Kingdom",
+      "followers": null,
+      "position": 62,
+      "peak": 51,
+      "added_at": "2026-11-25",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-newcastle-upon-tyne-united-kingdom/pl.c47d9d373bc04600adc8e70be9d75c88",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Manchester United Kingdom",
+      "followers": null,
+      "position": 66,
+      "peak": 66,
+      "added_at": "2026-11-22",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-manchester-united-kingdom/pl.c738ec2c872b4b7ea66406117691d67c",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Nottingham United Kingdom",
+      "followers": null,
+      "position": 73,
+      "peak": 41,
+      "added_at": "2026-11-23",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-nottingham-united-kingdom/pl.1c525c0e2d7c470e85d7e67dbd998ab7",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Bristol United Kingdom",
+      "followers": null,
+      "position": 75,
+      "peak": 57,
+      "added_at": "2026-11-26",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-bristol-united-kingdom/pl.75f1e044b0844615a9dcd630596b152a",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Portsmouth United Kingdom",
+      "followers": null,
+      "position": 79,
+      "peak": 69,
+      "added_at": "2026-11-22",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-portsmouth-united-kingdom/pl.de6386de4bc148d6bcea3a82f86cf5d3",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Birmingham United Kingdom",
+      "followers": null,
+      "position": 89,
+      "peak": 65,
+      "added_at": "2026-11-24",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-birmingham-united-kingdom/pl.2c989e536d1d4e6b9f3c010c8e05d556",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
+      "name": "Sheffield United Kingdom",
+      "followers": null,
+      "position": 90,
+      "peak": 90,
+      "added_at": "2026-11-28",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-sheffield-united-kingdom/pl.5af3a02c2d984f09acfa54fb22427411",
+      "curator": null,
+      "type": null,
+      "image": null,
+      "new": false
+     },
+     {
       "name": "Glasgow United Kingdom",
       "followers": null,
-      "position": 97,
+      "position": 95,
       "peak": 68,
       "added_at": "2026-11-25",
       "url": "https://music.apple.com/us/playlist/shazam-charts-glasgow-united-kingdom/pl.45fa6f4f0abf4a9c87b571e94abad50e",
@@ -2533,7 +2614,7 @@
      {
       "name": "United Kingdom",
       "followers": null,
-      "position": 99,
+      "position": 101,
       "peak": 91,
       "added_at": "2026-11-24",
       "url": "https://music.apple.com/us/playlist/shazam-charts-united-kingdom/pl.f3df92631c43423e866305ea8ba80745",
@@ -2543,22 +2624,10 @@
       "new": false
      },
      {
-      "name": "Portsmouth United Kingdom",
-      "followers": null,
-      "position": 108,
-      "peak": 69,
-      "added_at": "2026-11-22",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-portsmouth-united-kingdom/pl.de6386de4bc148d6bcea3a82f86cf5d3",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
       "name": "Australia - Dance",
       "followers": null,
-      "position": 114,
-      "peak": 111,
+      "position": 103,
+      "peak": 103,
       "added_at": "2026-11-27",
       "url": "https://music.apple.com/us/playlist/shazam-charts-australia-dance/pl.120a23a213c84f6090cb4d45d31fc4c1",
       "curator": null,
@@ -2569,7 +2638,7 @@
      {
       "name": "Cardiff United Kingdom",
       "followers": null,
-      "position": 117,
+      "position": 105,
       "peak": 97,
       "added_at": "2026-11-29",
       "url": "https://music.apple.com/us/playlist/shazam-charts-cardiff-united-kingdom/pl.54fe6199050a4cbfb6dfb6b628fa2a9b",
@@ -2579,33 +2648,9 @@
       "new": true
      },
      {
-      "name": "Leeds United Kingdom",
-      "followers": null,
-      "position": 122,
-      "peak": 95,
-      "added_at": "2026-11-25",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-leeds-united-kingdom/pl.4d4a492039e3460685e0de1984ce6ed4",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
-      "name": "Sheffield United Kingdom",
-      "followers": null,
-      "position": 123,
-      "peak": 95,
-      "added_at": "2026-11-28",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-sheffield-united-kingdom/pl.5af3a02c2d984f09acfa54fb22427411",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": true
-     },
-     {
       "name": "Edinburgh United Kingdom",
       "followers": null,
-      "position": 139,
+      "position": 111,
       "peak": 48,
       "added_at": "2026-11-23",
       "url": "https://music.apple.com/us/playlist/shazam-charts-edinburgh-united-kingdom/pl.4c580198752b48ab8be2635507b3dfb0",
@@ -2615,12 +2660,12 @@
       "new": false
      },
      {
-      "name": "Ireland",
+      "name": "Leeds United Kingdom",
       "followers": null,
-      "position": 169,
-      "peak": 86,
-      "added_at": "2026-11-24",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-ireland/pl.8961a1ef9ea8406a8fad5faae2db9416",
+      "position": 132,
+      "peak": 95,
+      "added_at": "2026-11-25",
+      "url": "https://music.apple.com/us/playlist/shazam-charts-leeds-united-kingdom/pl.4d4a492039e3460685e0de1984ce6ed4",
       "curator": null,
       "type": null,
       "image": null,
@@ -2629,22 +2674,10 @@
      {
       "name": "United States - Dance",
       "followers": null,
-      "position": 189,
+      "position": 183,
       "peak": 96,
       "added_at": "2026-11-24",
       "url": "https://music.apple.com/us/playlist/shazam-charts-united-states-dance/pl.e66869349fea4f3ba0f69f28881158a7",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": false
-     },
-     {
-      "name": "Dublin Ireland",
-      "followers": null,
-      "position": 192,
-      "peak": 82,
-      "added_at": "2026-11-24",
-      "url": "https://music.apple.com/us/playlist/shazam-charts-dublin-ireland/pl.96ea3457ea38427eb051cbaaf1c63577",
       "curator": null,
       "type": null,
       "image": null,
@@ -2715,6 +2748,15 @@
      "amazon_editorial": 11,
      "beatport_charts": 2,
      "shazam_charts": 21
+    },
+    {
+     "date": "2026-12-05",
+     "spotify_editorial": 13,
+     "apple_editorial": 5,
+     "deezer_editorial": 5,
+     "amazon_editorial": 11,
+     "beatport_charts": 2,
+     "shazam_charts": 19
     }
    ],
    "songstats": {
@@ -2725,11 +2767,11 @@
   "USA2P2681586": {
    "isrc": "USA2P2681586",
    "release_date": "2026-11-20",
-   "updated": "2026-12-04T06:21:31+00:00",
+   "updated": "2026-12-05T14:42:50+00:00",
    "momentum": "cooling",
-   "ups": 5,
-   "downs": 8,
-   "signal_count": 5,
+   "ups": 4,
+   "downs": 7,
+   "signal_count": 4,
    "tags": [
     "dj",
     "social"
@@ -2742,11 +2784,11 @@
      "kind": "flow",
      "floor": 2000,
      "low_volume": false,
-     "week": 178222,
-     "prev": 301734,
-     "pct": -41,
-     "total": 479956,
-     "as_of": "2026-12-03",
+     "week": 162113,
+     "prev": 342041,
+     "pct": -53,
+     "total": 504154,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
@@ -2754,8 +2796,8 @@
       0,
       0,
       0,
-      301734,
-      178222
+      342041,
+      162113
      ]
     },
     {
@@ -2765,20 +2807,20 @@
      "kind": "level",
      "floor": 10000,
      "low_volume": false,
-     "week": 10896031,
-     "prev": 22677500,
-     "pct": -52,
-     "total": 10896031,
-     "as_of": "2026-12-04",
+     "week": 10325196,
+     "prev": 22676070,
+     "pct": -54,
+     "total": 10325196,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
       null,
       null,
       null,
-      21121708,
-      22677500,
-      10896031
+      21187097,
+      22676070,
+      10325196
      ]
     },
     {
@@ -2788,20 +2830,20 @@
      "kind": "flow",
      "floor": 300,
      "low_volume": false,
-     "week": 131,
-     "prev": 2148,
-     "pct": -94,
-     "total": 8592,
-     "as_of": "2026-12-04",
+     "week": 122,
+     "prev": 1422,
+     "pct": -91,
+     "total": 8604,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      6313,
-      2148,
-      131
+      7060,
+      1422,
+      122
      ]
     },
     {
@@ -2811,20 +2853,20 @@
      "kind": "flow",
      "floor": 30,
      "low_volume": false,
-     "week": 151,
-     "prev": 94,
-     "pct": 61,
-     "total": 256,
-     "as_of": "2026-12-04",
+     "week": 166,
+     "prev": 118,
+     "pct": 41,
+     "total": 306,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      11,
-      94,
-      151
+      22,
+      118,
+      166
      ]
     },
     {
@@ -2857,11 +2899,11 @@
      "kind": "flow",
      "floor": 20000,
      "low_volume": false,
-     "week": 94228,
-     "prev": 43598,
-     "pct": 116,
-     "total": 142604,
-     "as_of": "2026-12-03",
+     "week": 81053,
+     "prev": 53341,
+     "pct": 52,
+     "total": 146665,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -2869,8 +2911,8 @@
       null,
       null,
       null,
-      43598,
-      94228
+      53341,
+      81053
      ]
     },
     {
@@ -2903,20 +2945,20 @@
      "kind": "flow",
      "floor": 10000,
      "low_volume": false,
-     "week": 35456,
-     "prev": 91077,
-     "pct": -61,
-     "total": 129000,
-     "as_of": "2026-12-03",
+     "week": 29788,
+     "prev": 87111,
+     "pct": -66,
+     "total": 133691,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      2467,
-      91077,
-      35456
+      16792,
+      87111,
+      29788
      ]
     },
     {
@@ -2926,20 +2968,20 @@
      "kind": "flow",
      "floor": 3,
      "low_volume": false,
-     "week": 6,
-     "prev": 4,
-     "pct": 50,
-     "total": 10,
-     "as_of": "2026-12-03",
+     "week": 5,
+     "prev": 5,
+     "pct": 0,
+     "total": 12,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      0,
-      4,
-      6
+      2,
+      5,
+      5
      ]
     },
     {
@@ -2949,20 +2991,20 @@
      "kind": "flow",
      "floor": 1000,
      "low_volume": false,
-     "week": 10342,
-     "prev": 12602,
-     "pct": -18,
-     "total": 22961,
-     "as_of": "2026-12-03",
+     "week": 8977,
+     "prev": 14073,
+     "pct": -36,
+     "total": 25303,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
       0,
       0,
       0,
-      17,
-      12602,
-      10342
+      2253,
+      14073,
+      8977
      ]
     }
    ],
@@ -2977,24 +3019,6 @@
      "metric": "tiktok_videos"
     },
     {
-     "group": "Social",
-     "text": "TikTok views +116% (94,228 this week vs 43,598 last week)",
-     "strength": 116,
-     "positive": true,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "tiktok_views"
-    },
-    {
-     "group": "Discovery",
-     "text": "Radio plays +61% (151 this week vs 94 last week)",
-     "strength": 61,
-     "positive": true,
-     "kind": "growth",
-     "low_volume": false,
-     "metric": "radio_plays"
-    },
-    {
      "group": "DJ & club",
      "text": "2 new Beatport DJ charts: Allexis (RO), PRG Radio",
      "strength": 55,
@@ -3002,18 +3026,36 @@
      "kind": "dj"
     },
     {
-     "group": "DJ & club",
-     "text": "DJ supports (1001Tracklists) +50% (6 this week vs 4 last week)",
-     "strength": 50,
+     "group": "Social",
+     "text": "TikTok views +52% (81,053 this week vs 53,341 last week)",
+     "strength": 52,
      "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "tiktok_views"
+    },
+    {
+     "group": "Discovery",
+     "text": "Radio plays +41% (166 this week vs 118 last week)",
+     "strength": 41,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "radio_plays"
+    },
+    {
+     "group": "DJ & club",
+     "text": "DJ supports (1001Tracklists) +0% (5 this week vs 5 last week)",
+     "strength": 0,
+     "positive": false,
      "kind": "growth",
      "low_volume": false,
      "metric": "dj_supports"
     },
     {
      "group": "DJ & club",
-     "text": "SoundCloud plays -18% (10,342 this week vs 12,602 last week)",
-     "strength": -18,
+     "text": "SoundCloud plays -36% (8,977 this week vs 14,073 last week)",
+     "strength": -36,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3021,8 +3063,8 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify streams -41% (178,222 this week vs 301,734 last week)",
-     "strength": -41,
+     "text": "Spotify streams -53% (162,113 this week vs 342,041 last week)",
+     "strength": -53,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3030,8 +3072,8 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify playlist reach -52% (10,896,031 now vs 22,677,500 a week ago)",
-     "strength": -52,
+     "text": "Spotify playlist reach -54% (10,325,196 now vs 22,676,070 a week ago)",
+     "strength": -54,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3039,8 +3081,8 @@
     },
     {
      "group": "Social",
-     "text": "YouTube views -61% (35,456 this week vs 91,077 last week)",
-     "strength": -61,
+     "text": "YouTube views -66% (29,788 this week vs 87,111 last week)",
+     "strength": -66,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3048,8 +3090,8 @@
     },
     {
      "group": "Discovery",
-     "text": "Shazams -94% (131 this week vs 2,148 last week)",
-     "strength": -94,
+     "text": "Shazams -91% (122 this week vs 1,422 last week)",
+     "strength": -91,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3057,31 +3099,24 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify editorial down 3 on last week (10 → 7)",
+     "text": "Spotify editorial down 4 on last week (10 → 6)",
      "strength": -100,
      "positive": false,
      "kind": "drop"
     },
     {
      "group": "Streaming",
-     "text": "Deezer editorial down 1 on last week (1 → 0)",
-     "strength": -100,
-     "positive": false,
-     "kind": "drop"
-    },
-    {
-     "group": "Streaming",
-     "text": "Amazon Music editorial down 2 on last week (5 → 3)",
+     "text": "Amazon Music editorial down 4 on last week (5 → 1)",
      "strength": -100,
      "positive": false,
      "kind": "drop"
     }
    ],
    "counts": {
-    "spotify_editorial": 7,
+    "spotify_editorial": 6,
     "apple_editorial": 4,
     "deezer_editorial": 0,
-    "amazon_editorial": 3,
+    "amazon_editorial": 1,
     "beatport_charts": 2,
     "shazam_charts": 0
    },
@@ -3102,7 +3137,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       747,
@@ -3118,6 +3154,7 @@
       13,
       1439,
       63,
+      122,
       0
      ]
     },
@@ -3137,7 +3174,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       49276,
@@ -3153,7 +3191,8 @@
       23327,
       13851,
       13851,
-      27527
+      27527,
+      24198
      ]
     },
     "spotify_reach": {
@@ -3174,25 +3213,27 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
-      2194677,
-      21121708,
-      21182891,
-      21304388,
-      30591634,
-      30678736,
-      30675962,
-      30179657,
-      22677500,
-      22675115,
-      22681204,
-      22680764,
-      22689047,
-      22693512,
-      22695890,
-      10896031
+      2195106,
+      21125879,
+      21187097,
+      21308590,
+      30595870,
+      30683001,
+      30680244,
+      30183792,
+      22678468,
+      22676070,
+      22682154,
+      22681716,
+      22690094,
+      22694564,
+      22696942,
+      10872349,
+      10325196
      ]
     },
     "tiktok_videos": {
@@ -3245,7 +3286,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       0,
@@ -3260,7 +3302,8 @@
       0,
       0,
       0,
-      0
+      0,
+      2
      ]
     }
    },
@@ -3268,7 +3311,7 @@
     "spotify": [
      {
       "name": "mint",
-      "followers": 5404716,
+      "followers": 5403694,
       "position": 32,
       "peak": 15,
       "added_at": "2026-11-20",
@@ -3280,7 +3323,7 @@
      },
      {
       "name": "Housewerk",
-      "followers": 2040793,
+      "followers": 2041571,
       "position": 35,
       "peak": 3,
       "added_at": "2026-11-20",
@@ -3292,7 +3335,7 @@
      },
      {
       "name": "UK House Music",
-      "followers": 741175,
+      "followers": 741160,
       "position": 7,
       "peak": 3,
       "added_at": "2026-11-20",
@@ -3303,20 +3346,8 @@
       "new": false
      },
      {
-      "name": "New Music Friday",
-      "followers": 531106,
-      "position": 29,
-      "peak": 29,
-      "added_at": "2026-11-20",
-      "url": "https://open.spotify.com/playlist/37i9dQZF1DWXJfnUiYjUKT",
-      "curator": "Spotify",
-      "type": "Editorial",
-      "image": "https://i.scdn.co/image/ab67706f000000025ecd496aafeeff2437e21d9a",
-      "new": false
-     },
-     {
       "name": "Umami",
-      "followers": 421933,
+      "followers": 421953,
       "position": 14,
       "peak": 7,
       "added_at": "2026-11-19",
@@ -3328,7 +3359,7 @@
      },
      {
       "name": "Dance Room 2026",
-      "followers": 337697,
+      "followers": 337710,
       "position": 29,
       "peak": 21,
       "added_at": "2026-11-19",
@@ -3367,13 +3398,25 @@
      {
       "name": "New in Dance",
       "followers": null,
-      "position": 17,
+      "position": 18,
       "peak": 17,
       "added_at": "2026-11-20",
       "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
       "curator": "Apple Music Dance",
       "type": "Editorial",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f7/c4/b2/f7c4b293-86c3-67ed-6fd0-50a2b4ed034c/U0MtTVMtV1ctTmV3X0luX0RhbmNlLUFEQU1fSUQ9MTQ2NjEyMzY3MC5wbmc.png/120x120SC.DN02.webp",
+      "new": false
+     },
+     {
+      "name": "Future Dance Hits",
+      "followers": null,
+      "position": 23,
+      "peak": 23,
+      "added_at": "2026-11-20",
+      "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
+      "curator": "Apple Music Dance",
+      "type": "Editorial",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fa/97/bc/fa97bc23-b9d5-2e69-cc8d-82415eec7ffc/U0MtTVMtV1ctRnV0dXJlX0RhbmNlX0hpdHMtQURBTV9JRD0xMDczNzc2Mjg2LnBuZw.png/120x120SC.DN02.webp",
       "new": false
      },
      {
@@ -3386,18 +3429,6 @@
       "curator": "Apple Music Electronic",
       "type": "Editorial",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/60/5b/f4/605bf42f-2b35-8b07-a9e4-3c0f8e81200a/U0MtTVMtV1ctTmV3X0luX0VsZWN0cm9uaWMtQURBTV9JRD0xNDY5MjY1ODQ2LnBuZw.png/120x120SC.DN02.webp",
-      "new": false
-     },
-     {
-      "name": "Future Dance Hits",
-      "followers": null,
-      "position": 35,
-      "peak": 29,
-      "added_at": "2026-11-20",
-      "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
-      "curator": "Apple Music Dance",
-      "type": "Editorial",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fa/97/bc/fa97bc23-b9d5-2e69-cc8d-82415eec7ffc/U0MtTVMtV1ctRnV0dXJlX0RhbmNlX0hpdHMtQURBTV9JRD0xMDczNzc2Mjg2LnBuZw.png/120x120SC.DN02.webp",
       "new": false
      }
     ],
@@ -3430,45 +3461,13 @@
        "MX",
        "US"
       ]
-     },
-     {
-      "name": "Fresh Dance",
-      "followers": null,
-      "position": 127,
-      "peak": 70,
-      "added_at": "2026-11-20",
-      "url": "https://music.amazon.com.au/playlists/B086BZ59PH",
-      "curator": "Amazon Music",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/519u-OYyZaL.jpg",
-      "new": false,
-      "markets": [
-       "AR",
-       "AU",
-       "DE"
-      ]
-     },
-     {
-      "name": "Novità Dance",
-      "followers": null,
-      "position": 148,
-      "peak": 48,
-      "added_at": "2026-11-20",
-      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
-      "curator": "Esperti di Amazon Music.",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/51hPltdYCqL.jpg",
-      "new": false,
-      "markets": [
-       "IT"
-      ]
      }
     ],
     "beatport": [
      {
       "name": "House",
       "followers": null,
-      "position": 24,
+      "position": 27,
       "peak": 13,
       "added_at": "2026-11-21",
       "url": "https://www.beatport.com/genre/id/5/top-100",
@@ -3480,7 +3479,7 @@
      {
       "name": "Overall Top 100",
       "followers": null,
-      "position": 75,
+      "position": 86,
       "peak": 25,
       "added_at": "2026-11-22",
       "url": "https://www.beatport.com/top-100",
@@ -3589,6 +3588,15 @@
      "amazon_editorial": 3,
      "beatport_charts": 2,
      "shazam_charts": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spotify_editorial": 6,
+     "apple_editorial": 4,
+     "deezer_editorial": 0,
+     "amazon_editorial": 1,
+     "beatport_charts": 2,
+     "shazam_charts": 0
     }
    ],
    "songstats": {
@@ -3599,11 +3607,11 @@
   "GBLV62622112": {
    "isrc": "GBLV62622112",
    "release_date": "2026-11-27",
-   "updated": "2026-12-04T06:21:34+00:00",
+   "updated": "2026-12-05T14:42:53+00:00",
    "momentum": "accelerating",
-   "ups": 10,
-   "downs": 2,
-   "signal_count": 10,
+   "ups": 11,
+   "downs": 4,
+   "signal_count": 11,
    "tags": [
     "dj",
     "editorial",
@@ -3617,11 +3625,11 @@
      "kind": "flow",
      "floor": 2000,
      "low_volume": false,
-     "week": 652117,
-     "prev": 0,
-     "pct": null,
-     "total": 652117,
-     "as_of": "2026-12-03",
+     "week": 770305,
+     "prev": 3744,
+     "pct": 20474,
+     "total": 774049,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
@@ -3629,8 +3637,8 @@
       0,
       0,
       0,
-      0,
-      652117
+      3744,
+      770305
      ]
     },
     {
@@ -3640,11 +3648,11 @@
      "kind": "level",
      "floor": 10000,
      "low_volume": false,
-     "week": 24464728,
-     "prev": 25392689,
-     "pct": -4,
-     "total": 24464728,
-     "as_of": "2026-12-04",
+     "week": 24320621,
+     "prev": 34772191,
+     "pct": -30,
+     "total": 24320621,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -3652,8 +3660,8 @@
       null,
       null,
       null,
-      25392689,
-      24464728
+      34772191,
+      24320621
      ]
     },
     {
@@ -3663,11 +3671,11 @@
      "kind": "flow",
      "floor": 300,
      "low_volume": false,
-     "week": 3305,
-     "prev": 138,
-     "pct": 2295,
-     "total": 3443,
-     "as_of": "2026-12-04",
+     "week": 3142,
+     "prev": 1051,
+     "pct": 199,
+     "total": 4193,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
@@ -3675,8 +3683,8 @@
       0,
       0,
       0,
-      138,
-      3305
+      1051,
+      3142
      ]
     },
     {
@@ -3686,11 +3694,11 @@
      "kind": "flow",
      "floor": 30,
      "low_volume": false,
-     "week": 204,
-     "prev": 0,
-     "pct": null,
-     "total": 204,
-     "as_of": "2026-12-04",
+     "week": 298,
+     "prev": 13,
+     "pct": 2192,
+     "total": 311,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
@@ -3698,8 +3706,8 @@
       0,
       0,
       0,
-      0,
-      204
+      13,
+      298
      ]
     },
     {
@@ -3732,11 +3740,11 @@
      "kind": "flow",
      "floor": 20000,
      "low_volume": false,
-     "week": 287690,
-     "prev": 141667,
-     "pct": 103,
-     "total": 453023,
-     "as_of": "2026-12-03",
+     "week": 263101,
+     "prev": 155225,
+     "pct": 69,
+     "total": 453886,
+     "as_of": "2026-12-04",
      "spark": [
       null,
       null,
@@ -3744,8 +3752,8 @@
       null,
       null,
       null,
-      141667,
-      287690
+      155225,
+      263101
      ]
     },
     {
@@ -3824,11 +3832,11 @@
      "kind": "flow",
      "floor": 10000,
      "low_volume": false,
-     "week": 120748,
+     "week": 119847,
      "prev": null,
      "pct": null,
-     "total": 142862,
-     "as_of": "2026-12-04",
+     "total": 167139,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -3837,7 +3845,7 @@
       null,
       null,
       null,
-      120748
+      119847
      ]
     },
     {
@@ -3847,11 +3855,11 @@
      "kind": "flow",
      "floor": 3,
      "low_volume": false,
-     "week": 4,
-     "prev": 0,
-     "pct": null,
-     "total": 4,
-     "as_of": "2026-12-02",
+     "week": 6,
+     "prev": 2,
+     "pct": 200,
+     "total": 8,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
@@ -3859,8 +3867,8 @@
       0,
       0,
       0,
-      0,
-      4
+      2,
+      6
      ]
     },
     {
@@ -3870,11 +3878,11 @@
      "kind": "flow",
      "floor": 1000,
      "low_volume": false,
-     "week": 45667,
-     "prev": 38674,
-     "pct": 18,
-     "total": 91381,
-     "as_of": "2026-12-03",
+     "week": 43467,
+     "prev": 44310,
+     "pct": -2,
+     "total": 103596,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -3882,25 +3890,34 @@
       null,
       null,
       null,
-      38674,
-      45667
+      44310,
+      43467
      ]
     }
    ],
    "signals": [
     {
-     "group": "Discovery",
-     "text": "Shazams +2295% (3,305 this week vs 138 last week)",
-     "strength": 2295,
+     "group": "Streaming",
+     "text": "Spotify streams +20474% (770,305 this week vs 3,744 last week)",
+     "strength": 20474,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
-     "metric": "shazams"
+     "metric": "spotify_streams"
+    },
+    {
+     "group": "Discovery",
+     "text": "Radio plays +2192% (298 this week vs 13 last week)",
+     "strength": 2192,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "radio_plays"
     },
     {
      "group": "Streaming",
-     "text": "New Spotify editorial: Dance Party, Running Club, 360 Dance +4 more",
-     "strength": 307,
+     "text": "New Spotify editorial: Running Club, 360 Dance, mint Canada +3 more",
+     "strength": 306,
      "positive": true,
      "kind": "editorial"
     },
@@ -3913,13 +3930,6 @@
     },
     {
      "group": "Streaming",
-     "text": "New Deezer editorial: 100% PAWSA",
-     "strength": 281,
-     "positive": true,
-     "kind": "editorial"
-    },
-    {
-     "group": "Streaming",
      "text": "New Amazon Music editorial: Nectar",
      "strength": 271,
      "positive": true,
@@ -3927,17 +3937,35 @@
     },
     {
      "group": "DJ & club",
-     "text": "New on Beatport: Tech House #6, Overall Top 100 #18, Staff Picks: Tech House #7",
+     "text": "New on Beatport: Overall Top 100 #16, Staff Picks: Tech House #15",
      "strength": 250,
      "positive": true,
      "kind": "chart"
     },
     {
      "group": "Discovery",
-     "text": "New Shazam chart: United Kingdom - Dance #96",
+     "text": "New Shazam chart: United Kingdom - Dance #83",
      "strength": 201,
      "positive": true,
      "kind": "chart"
+    },
+    {
+     "group": "DJ & club",
+     "text": "DJ supports (1001Tracklists) +200% (6 this week vs 2 last week)",
+     "strength": 200,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "dj_supports"
+    },
+    {
+     "group": "Discovery",
+     "text": "Shazams +199% (3,142 this week vs 1,051 last week)",
+     "strength": 199,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "shazams"
     },
     {
      "group": "DJ & club",
@@ -3948,8 +3976,8 @@
     },
     {
      "group": "Social",
-     "text": "TikTok views +103% (287,690 this week vs 141,667 last week)",
-     "strength": 103,
+     "text": "TikTok views +69% (263,101 this week vs 155,225 last week)",
+     "strength": 69,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
@@ -3957,17 +3985,17 @@
     },
     {
      "group": "DJ & club",
-     "text": "SoundCloud plays +18% (45,667 this week vs 38,674 last week)",
-     "strength": 18,
-     "positive": true,
+     "text": "SoundCloud plays -2% (43,467 this week vs 44,310 last week)",
+     "strength": -2,
+     "positive": false,
      "kind": "growth",
      "low_volume": false,
      "metric": "sc_plays"
     },
     {
      "group": "Streaming",
-     "text": "Spotify playlist reach -4% (24,464,728 now vs 25,392,689 a week ago)",
-     "strength": -4,
+     "text": "Spotify playlist reach -30% (24,320,621 now vs 34,772,191 a week ago)",
+     "strength": -30,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -3975,7 +4003,14 @@
     },
     {
      "group": "Streaming",
-     "text": "Spotify editorial down 14 on last week (31 → 17)",
+     "text": "Spotify editorial down 16 on last week (32 → 16)",
+     "strength": -100,
+     "positive": false,
+     "kind": "drop"
+    },
+    {
+     "group": "Streaming",
+     "text": "Deezer editorial down 1 on last week (4 → 3)",
      "strength": -100,
      "positive": false,
      "kind": "drop"
@@ -3989,11 +4024,11 @@
     }
    ],
    "counts": {
-    "spotify_editorial": 17,
+    "spotify_editorial": 16,
     "apple_editorial": 7,
-    "deezer_editorial": 5,
+    "deezer_editorial": 3,
     "amazon_editorial": 8,
-    "beatport_charts": 4,
+    "beatport_charts": 3,
     "shazam_charts": 1
    },
    "daily": {
@@ -4006,7 +4041,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       913,
@@ -4015,7 +4051,8 @@
       290,
       288,
       334,
-      365
+      365,
+      750
      ]
     },
     "spotify_streams": {
@@ -4027,7 +4064,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       3744,
@@ -4036,7 +4074,8 @@
       88765,
       50846,
       50846,
-      127264
+      127264,
+      121932
      ]
     },
     "spotify_reach": {
@@ -4050,18 +4089,20 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
-      4242322,
-      25392689,
-      34764318,
-      34826836,
-      35038661,
-      35089652,
-      35158758,
-      33717088,
-      24464728
+      4243402,
+      25400634,
+      34772191,
+      34834752,
+      35046683,
+      35097911,
+      35167019,
+      33725658,
+      24310616,
+      24320621
      ]
     },
     "tiktok_videos": {
@@ -4088,14 +4129,18 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       1,
       0,
       0,
       0,
-      0
+      0,
+      2,
+      2
      ]
     }
    },
@@ -4103,19 +4148,19 @@
     "spotify": [
      {
       "name": "Dance Party",
-      "followers": 9236338,
-      "position": 103,
-      "peak": 102,
+      "followers": 9236218,
+      "position": 96,
+      "peak": 96,
       "added_at": "2026-11-28",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DXaXB8fQg7xif",
       "curator": "Spotify",
       "type": "Personalized",
       "image": "https://i.scdn.co/image/ab67706f00000002d2c23cff8e4056e5c891216d",
-      "new": true
+      "new": false
      },
      {
       "name": "mint",
-      "followers": 5404716,
+      "followers": 5403694,
       "position": 2,
       "peak": 1,
       "added_at": "2026-11-27",
@@ -4127,7 +4172,7 @@
      },
      {
       "name": "Housewerk",
-      "followers": 2040793,
+      "followers": 2041571,
       "position": 6,
       "peak": 3,
       "added_at": "2026-11-27",
@@ -4139,7 +4184,7 @@
      },
      {
       "name": "Club Hits 2026",
-      "followers": 1143889,
+      "followers": 1143812,
       "position": 3,
       "peak": 1,
       "added_at": "2026-11-26",
@@ -4151,7 +4196,7 @@
      },
      {
       "name": "UK House Music",
-      "followers": 741175,
+      "followers": 741160,
       "position": 3,
       "peak": 1,
       "added_at": "2026-11-27",
@@ -4163,9 +4208,9 @@
      },
      {
       "name": "Running Club",
-      "followers": 736424,
-      "position": 71,
-      "peak": 71,
+      "followers": 736436,
+      "position": 67,
+      "peak": 67,
       "added_at": "2026-12-04",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DWT6anPZiHuxz",
       "curator": "Spotify",
@@ -4175,7 +4220,7 @@
      },
      {
       "name": "All New All Now",
-      "followers": 614517,
+      "followers": 614678,
       "position": 12,
       "peak": 5,
       "added_at": "2026-11-27",
@@ -4187,7 +4232,7 @@
      },
      {
       "name": "Dance Generation",
-      "followers": 448349,
+      "followers": 448322,
       "position": 14,
       "peak": 1,
       "added_at": "2026-11-26",
@@ -4199,7 +4244,7 @@
      },
      {
       "name": "Dance Room 2026",
-      "followers": 337697,
+      "followers": 337710,
       "position": 2,
       "peak": 2,
       "added_at": "2026-11-26",
@@ -4211,7 +4256,7 @@
      },
      {
       "name": "360 Dance",
-      "followers": 325182,
+      "followers": 325201,
       "position": 6,
       "peak": 6,
       "added_at": "2026-12-04",
@@ -4223,7 +4268,7 @@
      },
      {
       "name": "mint Canada",
-      "followers": 297113,
+      "followers": 297077,
       "position": 1,
       "peak": 1,
       "added_at": "2026-12-04",
@@ -4259,9 +4304,9 @@
      },
      {
       "name": "Editors' Picks: Best Songs of November",
-      "followers": 124850,
-      "position": 20,
-      "peak": 20,
+      "followers": 125256,
+      "position": 19,
+      "peak": 19,
       "added_at": "2026-12-03",
       "url": "https://open.spotify.com/playlist/37i9dQZF1DXahWDu9o481i",
       "curator": "Spotify",
@@ -4271,7 +4316,7 @@
      },
      {
       "name": "Altar JP: オルタナティブ・ダンスミュージック",
-      "followers": 92051,
+      "followers": 92050,
       "position": 21,
       "peak": 21,
       "added_at": "2026-12-03",
@@ -4283,7 +4328,7 @@
      },
      {
       "name": "Electronic + Dance Frequency",
-      "followers": 33042,
+      "followers": 33040,
       "position": 1,
       "peak": 1,
       "added_at": "2026-12-04",
@@ -4292,18 +4337,6 @@
       "type": "Editorial",
       "image": "https://i.scdn.co/image/ab67706f00000002be9525f47aa2aa2482deec69",
       "new": true
-     },
-     {
-      "name": "New Music Friday السعودية",
-      "followers": 7257,
-      "position": 35,
-      "peak": 35,
-      "added_at": "2026-11-27",
-      "url": "https://open.spotify.com/playlist/37i9dQZF1DWTySNetKuWAc",
-      "curator": "Spotify",
-      "type": "Editorial",
-      "image": "https://i.scdn.co/image/ab67706f00000002ddbc924ff80c54c0e1005522",
-      "new": false
      }
     ],
     "apple_music": [
@@ -4322,7 +4355,7 @@
      {
       "name": "B&L Fresh Batch Friday",
       "followers": null,
-      "position": 5,
+      "position": 34,
       "peak": 5,
       "added_at": "2026-11-29",
       "url": "https://music.apple.com/us/playlist/b-l-fresh-batch-friday/pl.12a3f3ca60364b17876fb5cf61f0d6d5",
@@ -4334,7 +4367,7 @@
      {
       "name": "New in Electronic",
       "followers": null,
-      "position": 9,
+      "position": 24,
       "peak": 9,
       "added_at": "2026-11-27",
       "url": "https://music.apple.com/us/playlist/new-in-electronic/pl.e395e6c47bc04b968e997ea55296d1be",
@@ -4344,9 +4377,21 @@
       "new": false
      },
      {
-      "name": "New Music Daily",
+      "name": "Future Dance Hits",
       "followers": null,
       "position": 12,
+      "peak": 12,
+      "added_at": "2026-11-27",
+      "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
+      "curator": "Apple Music Dance",
+      "type": "Editorial",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fa/97/bc/fa97bc23-b9d5-2e69-cc8d-82415eec7ffc/U0MtTVMtV1ctRnV0dXJlX0RhbmNlX0hpdHMtQURBTV9JRD0xMDczNzc2Mjg2LnBuZw.png/120x120SC.DN02.webp",
+      "new": false
+     },
+     {
+      "name": "New Music Daily",
+      "followers": null,
+      "position": 20,
       "peak": 12,
       "added_at": "2026-11-27",
       "url": "https://music.apple.com/us/playlist/new-music-daily/pl.2b0e6e332fdf4b7a91164da3162127b5",
@@ -4356,27 +4401,15 @@
       "new": false
      },
      {
-      "name": "Future Dance Hits",
+      "name": "danceXL",
       "followers": null,
       "position": 14,
       "peak": 14,
-      "added_at": "2026-11-27",
-      "url": "https://music.apple.com/us/playlist/future-dance-hits/pl.811ac0f053a242bbab06df4bebf90562",
-      "curator": "Apple Music Dance",
-      "type": "Editorial",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/fa/97/bc/fa97bc23-b9d5-2e69-cc8d-82415eec7ffc/U0MtTVMtV1ctRnV0dXJlX0RhbmNlX0hpdHMtQURBTV9JRD0xMDczNzc2Mjg2LnBuZw.png/120x120SC.DN02.webp",
-      "new": false
-     },
-     {
-      "name": "danceXL",
-      "followers": null,
-      "position": 15,
-      "peak": 15,
       "added_at": "2026-12-04",
       "url": "https://music.apple.com/us/playlist/dancexl/pl.6bf4415b83ce4f3789614ac4c3675740",
       "curator": "Apple Music Dance",
       "type": "Editorial",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/2a/35/83/2a35831a-efd2-2cf2-5c2c-5dfa4400ac13/1e47e9bc-092e-477c-a9ee-baa24d98dd1e.png/120x120SC.DN02.webp",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/6b/22/ff/6b22ff6b-74fe-2f2e-1150-13b5d2a99ced/f8003c33-7e4c-4550-8f60-a4e5e51b9f5b.png/120x120SC.DN02.webp",
       "new": true
      },
      {
@@ -4394,39 +4427,15 @@
     ],
     "deezer": [
      {
-      "name": "Les nouveautés du vendredi",
-      "followers": 206241,
-      "position": 76,
-      "peak": 76,
-      "added_at": "2026-11-27",
-      "url": "https://www.deezer.com/playlist/1478649355",
-      "curator": "Deezer Editors",
-      "type": null,
-      "image": "https://cdn-images.dzcdn.net/images/playlist/ae4ed2ee1e65ce7f25a24e955cf7d279/1000x1000-000000-80-0-0.jpg",
-      "new": false
-     },
-     {
-      "name": "Radar Weekly",
-      "followers": 186372,
-      "position": 25,
-      "peak": 25,
-      "added_at": "2026-11-27",
-      "url": "https://www.deezer.com/playlist/1282495565",
-      "curator": "Laeti - Deezer Pop Editor",
-      "type": null,
-      "image": "https://cdn-images.dzcdn.net/images/playlist/20a980cd1c3a32fa1a575f285d36cc23/1000x1000-000000-80-0-0.jpg",
-      "new": false
-     },
-     {
       "name": "Fresh House",
-      "followers": 45954,
-      "position": 15,
-      "peak": 15,
+      "followers": 45962,
+      "position": 8,
+      "peak": 8,
       "added_at": "2026-11-27",
       "url": "https://www.deezer.com/playlist/6090195324",
       "curator": "Laeti - Deezer Dance & EDM Editor",
       "type": null,
-      "image": "https://cdn-images.dzcdn.net/images/playlist/2686efc6b1c49a5d5d485f1369839b0d/1000x1000-000000-80-0-0.jpg",
+      "image": "https://cdn-images.dzcdn.net/images/playlist/f28fb14a7dcbf77b1fd56df35987af14/1000x1000-000000-80-0-0.jpg",
       "new": false
      },
      {
@@ -4451,14 +4460,14 @@
       "curator": "Deezer Artist Editor",
       "type": null,
       "image": "https://cdn-images.dzcdn.net/images/playlist/9f063e916e1ff54b166a535c2e066a2a/1000x1000-000000-80-0-0.jpg",
-      "new": true
+      "new": false
      }
     ],
     "amazon": [
      {
       "name": "Club Rules",
       "followers": null,
-      "position": 6,
+      "position": 7,
       "peak": 6,
       "added_at": "2026-11-26",
       "url": "https://music.amazon.co.jp/playlists/B08CNNBZ8W",
@@ -4500,7 +4509,7 @@
      {
       "name": "Fresh Dance",
       "followers": null,
-      "position": 14,
+      "position": 16,
       "peak": 14,
       "added_at": "2026-11-26",
       "url": "https://music.amazon.co.jp/playlists/B086BV3LFQ",
@@ -4525,52 +4534,14 @@
      {
       "name": "Nectar",
       "followers": null,
-      "position": 18,
+      "position": 19,
       "peak": 18,
       "added_at": "2026-12-04",
-      "url": "https://music.amazon.es/playlists/B07G4M3GC4",
+      "url": "https://music.amazon.co.jp/playlists/B07G4MLV27",
       "curator": "Amazon Music",
       "type": null,
       "image": "https://m.media-amazon.com/images/I/41aeywDOPwL.jpg",
       "new": true,
-      "markets": [
-       "AR",
-       "CA",
-       "DE",
-       "ES",
-       "FR",
-       "GB",
-       "IT",
-       "MX",
-       "US"
-      ]
-     },
-     {
-      "name": "Novità Dance",
-      "followers": null,
-      "position": 21,
-      "peak": 21,
-      "added_at": "2026-11-27",
-      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
-      "curator": "Esperti di Amazon Music.",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/51hPltdYCqL.jpg",
-      "new": false,
-      "markets": [
-       "IT"
-      ]
-     },
-     {
-      "name": "Dance UK",
-      "followers": null,
-      "position": 49,
-      "peak": 49,
-      "added_at": "2026-11-26",
-      "url": "https://music.amazon.de/playlists/B0BH8K559H",
-      "curator": "Amazon Music",
-      "type": null,
-      "image": "https://m.media-amazon.com/images/I/410LUU1A8vL.jpg",
-      "new": false,
       "markets": [
        "AR",
        "AU",
@@ -4582,6 +4553,7 @@
        "FR",
        "GB",
        "IN",
+       "IT",
        "JP",
        "MX",
        "US"
@@ -4616,26 +4588,68 @@
       "markets": [
        "ES"
       ]
+     },
+     {
+      "name": "Novità Dance",
+      "followers": null,
+      "position": 63,
+      "peak": 21,
+      "added_at": "2026-11-27",
+      "url": "https://music.amazon.it/playlists/B0BZDCHZWR",
+      "curator": "Esperti di Amazon Music.",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41Tfu1J+kvL.jpg",
+      "new": false,
+      "markets": [
+       "IT"
+      ]
+     },
+     {
+      "name": "Dance UK",
+      "followers": null,
+      "position": 75,
+      "peak": 48,
+      "added_at": "2026-11-26",
+      "url": "https://music.amazon.com.au/playlists/B0BH8CGPNF",
+      "curator": "Amazon Music",
+      "type": null,
+      "image": "https://m.media-amazon.com/images/I/41DuIjlChYL.jpg",
+      "new": false,
+      "markets": [
+       "AR",
+       "AU",
+       "BE",
+       "BR",
+       "CA",
+       "DE",
+       "ES",
+       "FR",
+       "GB",
+       "IN",
+       "JP",
+       "MX",
+       "US"
+      ]
      }
     ],
     "beatport": [
      {
       "name": "Tech House",
       "followers": null,
-      "position": 6,
-      "peak": 6,
+      "position": 5,
+      "peak": 4,
       "added_at": "2026-11-28",
       "url": "https://www.beatport.com/genre/id/11/top-100",
       "curator": null,
       "type": null,
       "image": null,
-      "new": true
+      "new": false
      },
      {
       "name": "Overall Top 100",
       "followers": null,
-      "position": 18,
-      "peak": 18,
+      "position": 16,
+      "peak": 13,
       "added_at": "2026-11-29",
       "url": "https://www.beatport.com/top-100",
       "curator": null,
@@ -4646,20 +4660,8 @@
      {
       "name": "Staff Picks: Tech House",
       "followers": null,
-      "position": 7,
+      "position": 15,
       "peak": 4,
-      "added_at": "2026-12-01",
-      "url": "https://www.beatport.com/genre/id/11/",
-      "curator": null,
-      "type": null,
-      "image": null,
-      "new": true
-     },
-     {
-      "name": "Banner: Tech House",
-      "followers": null,
-      "position": 8,
-      "peak": 8,
       "added_at": "2026-12-01",
       "url": "https://www.beatport.com/genre/id/11/",
       "curator": null,
@@ -4802,8 +4804,8 @@
      {
       "name": "United Kingdom - Dance",
       "followers": null,
-      "position": 96,
-      "peak": 96,
+      "position": 83,
+      "peak": 83,
       "added_at": "2026-11-29",
       "url": "https://music.apple.com/us/playlist/shazam-charts-united-kingdom-dance/pl.25b4bc330ebd4019b179b1e661bf518e",
       "curator": null,
@@ -4858,6 +4860,15 @@
      "amazon_editorial": 8,
      "beatport_charts": 4,
      "shazam_charts": 1
+    },
+    {
+     "date": "2026-12-05",
+     "spotify_editorial": 16,
+     "apple_editorial": 7,
+     "deezer_editorial": 3,
+     "amazon_editorial": 8,
+     "beatport_charts": 3,
+     "shazam_charts": 1
     }
    ],
    "songstats": {
@@ -4868,11 +4879,11 @@
   "QZFPL2600171": {
    "isrc": "QZFPL2600171",
    "release_date": "2026-11-25",
-   "updated": "2026-12-04T06:21:36+00:00",
-   "momentum": "steady",
-   "ups": 3,
+   "updated": "2026-12-05T14:42:56+00:00",
+   "momentum": "accelerating",
+   "ups": 4,
    "downs": 2,
-   "signal_count": 3,
+   "signal_count": 4,
    "tags": [
     "dj",
     "editorial"
@@ -4885,11 +4896,11 @@
      "kind": "flow",
      "floor": 2000,
      "low_volume": false,
-     "week": 42088,
-     "prev": 0,
-     "pct": null,
-     "total": 42088,
-     "as_of": "2026-12-03",
+     "week": 44291,
+     "prev": 3617,
+     "pct": 1125,
+     "total": 47908,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
@@ -4897,8 +4908,8 @@
       0,
       0,
       0,
-      0,
-      42088
+      3617,
+      44291
      ]
     },
     {
@@ -4908,11 +4919,11 @@
      "kind": "level",
      "floor": 10000,
      "low_volume": false,
-     "week": 1341896,
-     "prev": 7231008,
-     "pct": -81,
-     "total": 1341896,
-     "as_of": "2026-12-04",
+     "week": 1549747,
+     "prev": 7237241,
+     "pct": -79,
+     "total": 1549747,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -4920,8 +4931,8 @@
       null,
       null,
       null,
-      7231008,
-      1341896
+      7237241,
+      1549747
      ]
     },
     {
@@ -4931,11 +4942,11 @@
      "kind": "flow",
      "floor": 300,
      "low_volume": true,
-     "week": 74,
-     "prev": 26,
-     "pct": 185,
-     "total": 100,
-     "as_of": "2026-12-04",
+     "week": 63,
+     "prev": 47,
+     "pct": 34,
+     "total": 110,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
@@ -4943,8 +4954,8 @@
       0,
       0,
       0,
-      26,
-      74
+      47,
+      63
      ]
     },
     {
@@ -4954,11 +4965,11 @@
      "kind": "flow",
      "floor": 30,
      "low_volume": true,
-     "week": 2,
+     "week": 3,
      "prev": 0,
      "pct": null,
-     "total": 2,
-     "as_of": "2026-11-29",
+     "total": 3,
+     "as_of": "2026-12-04",
      "spark": [
       0,
       0,
@@ -4967,7 +4978,7 @@
       0,
       0,
       0,
-      2
+      3
      ]
     },
     {
@@ -5027,7 +5038,7 @@
      "prev": 0,
      "pct": null,
      "total": 0,
-     "as_of": "2026-12-04",
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -5046,11 +5057,11 @@
      "kind": "flow",
      "floor": 10000,
      "low_volume": true,
-     "week": 315,
-     "prev": 42,
-     "pct": 650,
-     "total": 384,
-     "as_of": "2026-12-03",
+     "week": 247,
+     "prev": 153,
+     "pct": 61,
+     "total": 427,
+     "as_of": "2026-12-05",
      "spark": [
       null,
       null,
@@ -5058,8 +5069,8 @@
       null,
       null,
       3,
-      42,
-      315
+      153,
+      247
      ]
     },
     {
@@ -5069,11 +5080,11 @@
      "kind": "flow",
      "floor": 1000,
      "low_volume": false,
-     "week": 4074,
-     "prev": 116,
-     "pct": 3412,
-     "total": 4190,
-     "as_of": "2026-12-03",
+     "week": 3881,
+     "prev": 1338,
+     "pct": 190,
+     "total": 5219,
+     "as_of": "2026-12-05",
      "spark": [
       0,
       0,
@@ -5081,16 +5092,39 @@
       0,
       0,
       0,
-      116,
-      4074
+      1338,
+      3881
      ]
     }
    ],
    "signals": [
     {
+     "group": "Streaming",
+     "text": "Spotify streams +1125% (44,291 this week vs 3,617 last week)",
+     "strength": 1125,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": false,
+     "metric": "spotify_streams"
+    },
+    {
+     "group": "Streaming",
+     "text": "New Apple Music editorial: Breaking Dance, New in Dance",
+     "strength": 282,
+     "positive": true,
+     "kind": "editorial"
+    },
+    {
      "group": "DJ & club",
-     "text": "SoundCloud plays +3412% (4,074 this week vs 116 last week)",
-     "strength": 3412,
+     "text": "New on Beatport: Dance / Pop #85",
+     "strength": 250,
+     "positive": true,
+     "kind": "chart"
+    },
+    {
+     "group": "DJ & club",
+     "text": "SoundCloud plays +190% (3,881 this week vs 1,338 last week)",
+     "strength": 190,
      "positive": true,
      "kind": "growth",
      "low_volume": false,
@@ -5098,22 +5132,8 @@
     },
     {
      "group": "Streaming",
-     "text": "New Apple Music editorial: New in Dance",
-     "strength": 281,
-     "positive": true,
-     "kind": "editorial"
-    },
-    {
-     "group": "DJ & club",
-     "text": "New on Beatport: Dance / Pop #59",
-     "strength": 250,
-     "positive": true,
-     "kind": "chart"
-    },
-    {
-     "group": "Streaming",
-     "text": "Spotify playlist reach -81% (1,341,896 now vs 7,231,008 a week ago)",
-     "strength": -81,
+     "text": "Spotify playlist reach -79% (1,549,747 now vs 7,237,241 a week ago)",
+     "strength": -79,
      "positive": false,
      "kind": "growth",
      "low_volume": false,
@@ -5128,15 +5148,6 @@
     },
     {
      "group": "Social",
-     "text": "YouTube views +650% (315 this week vs 42 last week)",
-     "strength": 650,
-     "positive": true,
-     "kind": "growth",
-     "low_volume": true,
-     "metric": "yt_views"
-    },
-    {
-     "group": "Social",
      "text": "TikTok views +236% (9,678 this week vs 2,882 last week)",
      "strength": 236,
      "positive": true,
@@ -5145,9 +5156,18 @@
      "metric": "tiktok_views"
     },
     {
+     "group": "Social",
+     "text": "YouTube views +61% (247 this week vs 153 last week)",
+     "strength": 61,
+     "positive": true,
+     "kind": "growth",
+     "low_volume": true,
+     "metric": "yt_views"
+    },
+    {
      "group": "Discovery",
-     "text": "Shazams +185% (74 this week vs 26 last week)",
-     "strength": 185,
+     "text": "Shazams +34% (63 this week vs 47 last week)",
+     "strength": 34,
      "positive": true,
      "kind": "growth",
      "low_volume": true,
@@ -5165,7 +5185,7 @@
    ],
    "counts": {
     "spotify_editorial": 1,
-    "apple_editorial": 1,
+    "apple_editorial": 2,
     "deezer_editorial": 0,
     "amazon_editorial": 1,
     "beatport_charts": 1,
@@ -5183,7 +5203,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
       13,
@@ -5194,7 +5215,8 @@
       6,
       7,
       5,
-      4
+      4,
+      10
      ]
     },
     "spotify_streams": {
@@ -5208,7 +5230,8 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-04"
      ],
      "values": [
       1206,
@@ -5219,7 +5242,8 @@
       5303,
       3040,
       3040,
-      6373
+      6373,
+      5820
      ]
     },
     "spotify_reach": {
@@ -5234,19 +5258,21 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
      ],
      "values": [
-      1454285,
-      1454865,
-      7231008,
-      7233663,
-      7236139,
-      7236889,
-      7243402,
-      7026701,
-      7026701,
-      1341896
+      1454380,
+      1454960,
+      7234586,
+      7237241,
+      7239722,
+      7240472,
+      7246995,
+      7030183,
+      7030183,
+      1550725,
+      1549747
      ]
     },
     "tiktok_videos": {
@@ -5289,7 +5315,7 @@
     "spotify": [
      {
       "name": "Fresh Finds",
-      "followers": 1232886,
+      "followers": 1232857,
       "position": 29,
       "peak": 7,
       "added_at": "2026-11-25",
@@ -5302,9 +5328,21 @@
     ],
     "apple_music": [
      {
+      "name": "Breaking Dance",
+      "followers": null,
+      "position": 10,
+      "peak": 10,
+      "added_at": "2026-12-04",
+      "url": "https://music.apple.com/us/playlist/breaking-dance/pl.77a913605bba4a968c5cb2b93d87b2ca",
+      "curator": "Apple Music Dance",
+      "type": "Editorial",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ed/fa/e2/edfae28c-4668-19b0-bb24-242ad3c094d2/U0MtTVMtV1ctQnJlYWtpbmdfRGFuY2VfRURNLUFEQU1fSUQ9MTEyNDU0MTA4My5wbmc.png/120x120SC.DN02.webp",
+      "new": true
+     },
+     {
       "name": "New in Dance",
       "followers": null,
-      "position": 30,
+      "position": 31,
       "peak": 30,
       "added_at": "2026-12-04",
       "url": "https://music.apple.com/us/playlist/new-in-dance/pl.9bd9accafe864654aac9f2dcceca5a69",
@@ -5319,13 +5357,13 @@
      {
       "name": "Fresh Dance",
       "followers": null,
-      "position": 56,
+      "position": 136,
       "peak": 56,
       "added_at": "2026-11-26",
-      "url": "https://music.amazon.com.br/playlists/B086BZ59PH",
+      "url": "https://music.amazon.com.au/playlists/B086BZ59PH",
       "curator": "Amazon Music",
       "type": null,
-      "image": "https://m.media-amazon.com/images/I/519u-OYyZaL.jpg",
+      "image": "https://m.media-amazon.com/images/I/41k1ze+5A-L.jpg",
       "new": false,
       "markets": [
        "AR",
@@ -5343,8 +5381,8 @@
      {
       "name": "Dance / Pop",
       "followers": null,
-      "position": 59,
-      "peak": 59,
+      "position": 85,
+      "peak": 48,
       "added_at": "2026-11-29",
       "url": "https://www.beatport.com/genre/id/39/top-100",
       "curator": null,
@@ -5401,6 +5439,15 @@
      "amazon_editorial": 1,
      "beatport_charts": 1,
      "shazam_charts": 0
+    },
+    {
+     "date": "2026-12-05",
+     "spotify_editorial": 1,
+     "apple_editorial": 2,
+     "deezer_editorial": 0,
+     "amazon_editorial": 1,
+     "beatport_charts": 1,
+     "shazam_charts": 0
     }
    ],
    "songstats": {
@@ -5409,5 +5456,5 @@
    }
   }
  },
- "generated_at": "2026-12-04T06:21:36+00:00"
+ "generated_at": "2026-12-05T14:42:56+00:00"
 }
