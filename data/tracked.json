@@ -64,6 +64,14 @@
       "label": "MAISON ARTS",
       "image": "https://i.scdn.co/image/ab67616d00001e0283dc5542531f3e6f0ed3fd16",
       "added_at": "2026-12-09"
+    },
+    {
+      "isrc": "GBUM72606372",
+      "artist": "Morgan Seatree & Sam Sparro",
+      "track": "Next To You (Black & Gold)",
+      "label": "POSITIVA",
+      "image": "https://i.scdn.co/image/ab67616d00001e02a55d6c74422e3b33a32edebd",
+      "added_at": "2026-12-09"
     }
   ]
 }
